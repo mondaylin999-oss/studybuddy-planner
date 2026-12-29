@@ -1,0 +1,42 @@
+{
+  "studentName": "Aye Chan",
+  "dailyHours": 3,
+  "startDate": "2027-01-20",
+  "subjects": [
+    {
+      "id": "sub-phy",
+      "name": "Physics",
+      "examDate": "2027-02-02",
+      "topics": [
+        { "id": "phy-1", "name": "Newton's laws", "confidence": 4 },
+        { "id": "phy-2", "name": "Ohm's law and circuits", "confidence": 2 },
+        { "id": "phy-3", "name": "Waves and sound", "confidence": 3 },
+        { "id": "phy-4", "name": "Electromagnetic induction", "confidence": 1 }
+      ]
+    },
+    {
+      "id": "sub-chem",
+      "name": "Chemistry",
+      "examDate": "2027-02-04",
+      "topics": [
+        { "id": "chem-1", "name": "Acids, bases and pH", "confidence": 2 },
+        { "id": "chem-2", "name": "Periodic table trends", "confidence": 3 },
+        { "id": "chem-3", "name": "Chemical bonding", "confidence": 4 },
+        { "id": "chem-4", "name": "Organic reaction basics", "confidence": 1 }
+      ]
+    },
+    {
+      "id": "sub-math",
+      "name": "Mathematics",
+      "examDate": "2027-02-06",
+      "topics": [
+        { "id": "math-1", "name": "Quadratic equations", "confidence": 2 },
+        { "id": "math-2", "name": "Trigonometric identities", "confidence": 1 },
+        { "id": "math-3", "name": "Coordinate geometry", "confidence": 3 },
+        { "id": "math-4", "name": "Probability", "confidence": 4 }
+      ]
+    }
+  ],
+  "sessions": [],
+  "sampleSyllabus": "Unit 1: Motion and forces\nUnit 2: Electricity and circuits\n- Ohm's law\n- Series and parallel circuits\nUnit 3: Waves\nSound, frequency, resonance"
+}
