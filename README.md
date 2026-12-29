@@ -104,6 +104,6 @@ The docs/ folder is a static copy of this app for GitHub Pages. It runs entirely
 
 The original server behavior is included in docs/static-api.js, with the seeded demo data. Requests the app would send to /api are handled in the page. Changes that the original app saved on the server are stored in this browser's localStorage, so they stay after a reload on the same browser and are not shared with anyone else. Asset paths are relative, so the demo works from https://mondaylin999-oss.github.io/studybuddy-planner/docs/.
 
-To publish it, set GitHub Pages to deploy from the main branch and the /docs folder. To try it locally, serve this repository folder with any static file server and open /docs/. Opening docs/index.html directly from disk may not load the scripts.
+To publish it, set GitHub Pages to deploy from the main branch and the /docs folder. After a UI change, run `npm run build:pages` to refresh the static files in `docs/` while keeping `docs/static-api.js` and `docs/.nojekyll`. To try it locally, serve this repository folder with any static file server and open /docs/. Opening docs/index.html directly from disk may not load the scripts.
 
 The source app at the repository root is unchanged and still runs with its own local server, as described above.
